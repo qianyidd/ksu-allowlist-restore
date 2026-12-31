@@ -6,8 +6,8 @@
 }
 
 # Keep module Application and LSPosed settings helper Activity class names
--keep public class io.github.ksurestore.KsuRestoreApp { public <init>(); }
--keep public class io.github.ksurestore.ui.MainActivity { public <init>(); }
+-keep public class io.github.qianyidd.ksurestore.KsuRestoreApp { public <init>(); }
+-keep public class io.github.qianyidd.ksurestore.ui.MainActivity { public <init>(); }
 
 # Avoid warnings for optional org.json or Android stubs during R8 shrinking
 -dontwarn org.jetbrains.annotations.**

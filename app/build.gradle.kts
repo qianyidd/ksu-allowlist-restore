@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace = "io.github.ksurestore"
+    namespace = "io.github.qianyidd.ksurestore"
     compileSdk = 37
     buildToolsVersion = "37.0.0"
 
     defaultConfig {
-        applicationId = "io.github.ksurestore"
+        applicationId = "io.github.qianyidd.ksurestore"
         minSdk = 26
         targetSdk = 34
         versionCode = 2
