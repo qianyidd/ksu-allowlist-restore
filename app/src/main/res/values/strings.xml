@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KSU授权恢复</string>
+    <string name="module_description">直接寄生集成在 KernelSU 管理器内，备份并自动恢复冷启动后丢失的授权名单（无需外部界面或心跳）</string>
+</resources>
