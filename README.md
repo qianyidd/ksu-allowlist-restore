@@ -138,6 +138,6 @@ cd ksu-allowlist-restore
    - 覆盖升级 KernelSU 管理器后确认 LSPosed 作用域勾选仍在，并强行停止一次管理器。
    - 若看不到悬浮入口，先确认框架版本支持 **libxposed API 101/102**，以及模块是否已开启。
 5. **二次适配文件**：
-   - 反射探测：[KsuReflectionBridge.kt](app/src/main/java/io/github/ksurestore/ksu/KsuReflectionBridge.kt)
-   - 包名与候选类：[Constants.kt](app/src/main/java/io/github/ksurestore/common/Constants.kt)
-   - 悬浮面板 UI：[InManagerPanelController.kt](app/src/main/java/io/github/ksurestore/xposed/InManagerPanelController.kt)
+   - 反射探测：[KsuReflectionBridge.kt](app/src/main/java/io/github/qianyidd/ksurestore/ksu/KsuReflectionBridge.kt)
+   - 包名与候选类：[Constants.kt](app/src/main/java/io/github/qianyidd/ksurestore/common/Constants.kt)
+   - 悬浮面板 UI：[InManagerPanelController.kt](app/src/main/java/io/github/qianyidd/ksurestore/xposed/InManagerPanelController.kt)
